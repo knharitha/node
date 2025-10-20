@@ -1,0 +1,26 @@
+<div class="container mt-3 pt-3">
+    <h4 class="h4 text-center">View Employee</h4>
+    <table class="table">
+  <thead>
+    <tr>
+      <th scope="col">Name</th>
+      <th scope="col">Position</th>
+      <th scope="col">Photo</th>
+      <th scope="col">Resume</th>
+      <th scope="col">Action</th>
+
+    </tr>
+  </thead>
+  <tbody class="table-group-divider">
+    {{#each emp}}
+    <tr>
+      <td>{{this.name}}</td>
+      <td>{{this.position}}</td>
+      <td><img src="/uploads/{{this.image}}" height="50"><br><a href="/editimage/{{this._id}}">Change Image</a></td>
+      <td><a href="/uploads/{{this.resume}}">view resume</a></td>
+      <td><a href="/editEmp/{{this._id}}">Edit</a> <a href="/deleteEmp/{{this._id}}">Delete</a></td>
+    </tr>
+    {{/each}}
+  </tbody>
+</table>
+</div>

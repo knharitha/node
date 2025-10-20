@@ -1,0 +1,17 @@
+<div class="container mt-3 pt-5">
+    <h4 class="h4 text-center">Edit Employee</h4>
+    <form method="post" action="/update/{{emp._id}}">
+        <div class="row g-3">
+            <div class="col">
+                <label>Full Name:</label>
+                <input type="text" class="form-control" name="name" value="{{emp.name}}" aria-label="Full name">
+                <label>Position</label>
+                <input type="text" class="form-control" name="position" value="{{emp.position}}" aria-label="position">
+            </div>
+            
+            <div class="col-12">
+                <button type="submit" class="btn btn-primary">Save</button>
+            </div>
+        </div>
+    </form>
+</div>

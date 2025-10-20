@@ -1,0 +1,25 @@
+<div class="container mt-5 pt-5">
+  
+    <form
+      method="post"
+      action="/updateImage/{{fetchEmp._id}}"
+      enctype="multipart/form-data"
+    >
+
+     
+        <h4>Current Image</h4>
+        <img src="/uploads/{{fetchEmp.image}}" height="50" /><br><br>
+     
+      
+        <label>New Image:</label>
+        <input type="file" name="image" accept="image/*" />
+    <br><br>
+
+  <div class="text-center col-4">
+        <input type="submit" value="save">
+      </div>
+
+    </form>
+
+
+</div>
